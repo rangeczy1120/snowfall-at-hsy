@@ -1,5 +1,13 @@
 {
   "name": "snowfall-at-hsy",
+  "version": "1.0.0",
+  "description": "雪落华师一 — 基于 Three.js 与 WebGL 2 的三维校园雪景互动漫游",
+  "author": "燃成 (rangeczy1120)",
+  "homepage": "https://rangeczy1120.github.io/snowfall-at-hsy/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rangeczy1120/snowfall-at-hsy.git"
+  },
   "private": true,
   "type": "module",
   "scripts": {"build":"node build.mjs","test":"node test.cjs"},
