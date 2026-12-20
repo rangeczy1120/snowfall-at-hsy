@@ -1,0 +1,11 @@
+{
+  "name": "snowfall-at-hsy",
+  "private": true,
+  "type": "module",
+  "scripts": {"build":"node build.mjs","test":"node test.cjs"},
+  "dependencies": {
+    "esbuild": "^0.25.11",
+    "playwright-core": "^1.56.1",
+    "three": "^0.180.0"
+  }
+}

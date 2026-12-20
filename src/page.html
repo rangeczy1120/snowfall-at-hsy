@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#d3e1ee">
+<title>雪落华师一 · 校园漫游</title>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<canvas id="view" aria-label="华中师范大学第一附属中学雪景，按 WASD 行走，拖动环视"></canvas>
+<div id="veil"></div>
+<div id="hud">
+  <header>
+    <div class="identity">
+      <svg class="seal" viewBox="0 0 40 44" fill="currentColor" aria-hidden="true"><path d="M7 6h6V3h3v3h8V3h3v3h6v3h-6v3h-3V9h-8v3h-3V9H7zM5 14h30v3H22v4h6v-3h3v3h6v3h-6v3h-3v-3h-6v5h10v3H22v8h-4v-8H8v-3h10v-5h-6v3H9v-3H3v-3h6v-3h3v3h6v-4H5z"/></svg>
+      <h1>雪落华师一</h1>
+    </div>
+    <nav>
+      <button id="atlas" title="校园地图 (M)" aria-label="校园地图" data-icon="map"><span>校园地图</span></button>
+      <i></i>
+      <button id="snow" title="雪量 (N)" aria-label="切换雪量" data-icon="snow"></button>
+      <button id="day" title="切换晨昏 (L)" aria-label="切换晨昏" data-icon="sun"></button>
+      <button id="sound" title="环境声 (B)" aria-label="环境声" data-icon="mute"></button>
+      <button id="screen" title="全屏 (F)" aria-label="全屏" data-icon="full"></button>
+      <button id="help" title="操作说明 (?)" aria-label="操作说明" data-icon="help"></button>
+    </nav>
+  </header>
+  <footer>
+    <div class="place"><div class="compass"><span>北</span><svg viewBox="0 0 44 44" id="needle"><path fill="#d14b40" d="M22 5 27 23 22 21 17 23Z"/><path fill="white" d="M22 39 27 23 22 25 17 23Z"/></svg></div>
+      <div><div id="mode">步行漫游</div><strong id="place">南大门</strong></div>
+    </div>
+    <div id="keys"><span><kbd>W A S D</kbd> 行走</span><span><kbd>Shift</kbd> 加速</span><span>拖动环视</span><span>单击锁定鼠标</span></div>
+    <div class="commands">
+    <button id="air" title="切换鸟瞰 (V)" aria-label="切换鸟瞰" data-icon="air"></button>
+    <button id="tour" data-icon="play"><span>中轴导览</span></button>
+    </div>
+  </footer>
+  <div id="tourbar"></div>
+</div>
+<div id="joystick"><div></div></div>
+<div id="toast" role="status"></div>
+<dialog id="mapDialog">
+  <div class="sheet"><div class="mapTitle"><h2>校园地图</h2><button data-close aria-label="关闭地图" data-icon="close"></button></div>
+  <div class="mapBody"><div id="mapArea"></div>
+    <div class="places"><h3>中轴线</h3><div id="mainStops"></div><h3>教学楼</h3><div id="rooms"></div><h3>周边</h3><div id="more"></div></div>
+  </div>
+  <div class="mapHint"><span>点选地点，直接前往</span><span><b>●</b> 当前位置</span></div></div>
+</dialog>
+<dialog id="helpDialog">
+  <div class="sheet">
+    <div class="mapTitle"><h2>漫游指南</h2><button data-close aria-label="关闭说明" data-icon="close"></button></div>
+    <p>从校名石两侧进门，沿棕榈道前行。绕过「华」字雕塑，穿过厚德广场，便是科教中心。</p>
+    <dl>
+      <dt>W A S D / 方向键</dt><dd>行走，按住 Shift 加速</dd>
+      <dt>拖动 / 滚轮</dt><dd>转动视角 / 调整视野</dd>
+      <dt>单击画面 / Esc</dt><dd>锁定 / 释放鼠标</dd>
+      <dt>M / 1 – 4</dt><dd>地图 / 中轴四个地点</dd>
+      <dt>V / Q E</dt><dd>鸟瞰或返回步行 / 降低、升高</dd>
+      <dt>T / H / F</dt><dd>中轴导览 / 隐藏界面 / 全屏</dd>
+      <dt>N / L / B</dt><dd>雪量 / 晨昏 / 环境声</dd>
+    </dl>
+    <p>触屏可用左侧摇杆行走，滑动画面转向。导览中可随时移动，接手自由漫游。</p>
+  </div>
+</dialog>
+<div id="loading"><div>雪落华师一</div><small>正在加载校园</small></div>
+<script>/*SCRIPT*/</script>
+</body></html>

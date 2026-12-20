@@ -1,0 +1,16 @@
+# Dependencies
+/node_modules/
+
+# Local high-res archive & media (videos published via GitHub Releases)
+/photos/
+/videos/
+
+# Automated test & render outputs
+/work/dusk-check/
+/work/validation/
+/work/test*.jpg
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log
